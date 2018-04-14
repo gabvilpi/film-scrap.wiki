@@ -4,4 +4,4 @@ Componentes del grupo:
 * Leire Iturregi Inoriza
 
 Descripción de ficheros:
-* film-scrap.py: 
+* film-scrap.py: fichero que mediante peticiones anónimas recorre todas las películas de la web Filmaffinity y guarda sus datos en un archivo CSV.
